@@ -73,7 +73,7 @@ body div {
 }
 
 .theme-toggle {
-  position: fixed;
+  position: sticky;
   top: 16px;
   right: 16px;
   border: none;
